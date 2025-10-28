@@ -1,0 +1,51 @@
+# Dependencies
+node_modules
+npm-debug.log
+yarn-error.log
+
+# Package manager files
+.npmrc
+package-lock.json
+yarn.lock
+
+# Build outputs
+dist
+build
+
+# Environment and config files
+.env
+.env.local
+.env.production
+.env.staging
+
+# IDE and editor files
+.vscode
+.idea
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs
+
+# Testing and coverage
+coverage
+.nyc_output
+jest_*
+
+# Git
+.git
+.gitignore
+
+# Docker
+Dockerfile*
+.dockerignore
+docker-compose*
+
+# Documentation
+README.md
+*.md

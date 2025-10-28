@@ -135,11 +135,6 @@ out/
 tmp/
 temp/
 
-# Docker
-.dockerignore
-Dockerfile*
-docker-compose*
-
 # Package manager lock files (optional - some prefer to include these)
 # package-lock.json
 # yarn.lock
