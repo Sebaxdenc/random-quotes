@@ -1,9 +1,14 @@
 # URLS Entrega
 Repositorio: https://github.com/Sebaxdenc/random-quotes
+
 Imagen Docker Hub: sebasmedch/random-quotes
+
 	run: docker run -p 8080:8080 sebasmedch/random-quotes:latest
+	
 	docker pull sebasmedch/random-quotes
+	
 	https://hub.docker.com/r/sebasmedch/random-quotes
+	
 
 # Random Quotes API
 
